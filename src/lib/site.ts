@@ -2,7 +2,7 @@ import { cacheLife } from "next/cache";
 
 export const SITE = {
   name: "netspy",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://netspy.vercel.app",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://netspy-js.vercel.app",
   description:
     "See every request your Node.js server makes. Wrap your dev command and watch server-side fetch, http and https calls in a live panel, then let AI agents read them over MCP.",
   github: "https://github.com/mursel05/netspy",
